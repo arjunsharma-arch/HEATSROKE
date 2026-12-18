@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101113">
+  <title>Heatstroke — Find Your Sound. Explore Every Instrument.</title>
+  <meta name="description" content="Explore the world of musical instruments with Heatstroke. Discover guitar types, learn how instruments work, compare sounds and start your musical journey.">
+  <meta name="keywords" content="musical instruments, guitar types, electric guitar, acoustic guitar, bass guitar, drums, keyboard, music learning">
+  <meta property="og:title" content="Heatstroke — Find Your Sound">
+  <meta property="og:description" content="A modern guide to musical instruments, with a special focus on guitars and their many styles.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1510915361894-db8b60106cb1?auto=format&fit=crop&w=1200&q=85">
+  <meta name="author" content="Heatstroke">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+    :root{--bg:#101113;--panel:#191b1f;--panel2:#202329;--text:#f5f3ef;--muted:#a6a7aa;--accent:#ff5b35;--accent2:#ff9a54;--line:rgba(255,255,255,.1);--max:1180px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;line-height:1.65}body.menu-open{overflow:hidden}a{color:inherit;text-decoration:none}button,input,textarea{font:inherit}img{display:block;max-width:100%}.container{width:min(var(--max),calc(100% - 44px));margin:auto}.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--accent2);font-size:.75rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase}.eyebrow:before{content:"";width:23px;height:1px;background:currentColor}h1,h2,h3,p{margin-top:0}h1,h2,h3{font-family:'Space Grotesk',sans-serif;line-height:1.08;letter-spacing:-.045em}h1{font-size:clamp(3.3rem,8vw,6.8rem);max-width:850px;margin:22px 0}h2{font-size:clamp(2.2rem,5vw,3.8rem);margin:15px 0 18px}h3{font-size:1.35rem}.section{padding:110px 0}.section-head{max-width:660px;margin-bottom:48px}.section-head p,.muted{color:var(--muted)}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 21px;border-radius:5px;background:var(--accent);color:white;font-weight:700;border:1px solid var(--accent);transition:.25s;cursor:pointer}.btn:hover{background:#ff744f;transform:translateY(-3px);box-shadow:0 12px 30px #ff5b3530}.btn-outline{background:transparent;border-color:#ffffff45}.btn-outline:hover{background:#ffffff12;border-color:#fff;box-shadow:none}.btn-small{padding:10px 15px;font-size:.88rem}
+    /* Navigation */
+    .nav-wrap{position:sticky;top:0;z-index:100;background:#101113eF;backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}nav{height:78px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:11px;font:700 1.35rem 'Space Grotesk';letter-spacing:-.06em}.brand-mark{width:34px;height:34px;display:grid;place-items:center;background:var(--accent);border-radius:9px;font-size:1.2rem;transform:rotate(-8deg)}.nav-links{display:flex;align-items:center;gap:27px;font-size:.88rem;color:#d4d4d4}.nav-links a:not(.btn):hover{color:var(--accent2)}.nav-links .btn{color:white}.menu-toggle{display:none;background:none;color:white;border:0;font-size:1.7rem;cursor:pointer}
+    /* Hero */
+    .hero{position:relative;min-height:690px;display:flex;align-items:center;overflow:hidden;padding:95px 0 105px;background:radial-gradient(ellipse at 75% 50%,#52271e55,transparent 38%),linear-gradient(110deg,#101113 35%,#171516 100%)}.hero:after{content:"";position:absolute;right:-10%;top:5%;width:55%;height:90%;background:linear-gradient(135deg,transparent,#ff5b3515);transform:skewX(-18deg);pointer-events:none}.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:35px;position:relative;z-index:1}.hero-copy p{font-size:1.08rem;color:#b9b9bb;max-width:550px;margin-bottom:30px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap}.hero-note{display:flex;align-items:center;gap:13px;margin-top:38px;color:#aaa;font-size:.82rem}.avatar-stack{display:flex}.avatar-stack span{width:28px;height:28px;border-radius:50%;border:2px solid var(--bg);margin-left:-7px;background:linear-gradient(135deg,#f7a36a,#6c382a)}.avatar-stack span:first-child{margin:0;background:linear-gradient(135deg,#f3d0a1,#79553d)}.hero-visual{position:relative;min-height:510px}.hero-photo{position:absolute;inset:12px 25px 12px 35px;border-radius:8px;overflow:hidden;transform:rotate(2deg);border:1px solid #ffffff25;box-shadow:0 35px 80px #0009}.hero-photo img{width:100%;height:100%;object-fit:cover;filter:saturate(.8) brightness(.75)}.hero-photo:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#101113a8,transparent 60%)}.floating-tag{position:absolute;z-index:2;background:#22252a;border:1px solid var(--line);padding:14px 17px;border-radius:7px;box-shadow:0 15px 35px #0007}.tag-one{left:0;top:60px}.tag-two{right:0;bottom:55px}.floating-tag strong{display:block;font:600 1.05rem 'Space Grotesk'}.floating-tag small{color:var(--muted)}.tag-icon{color:var(--accent2);font-size:1.25rem}
+    /* ticker */
+    .ticker{border-block:1px solid var(--line);overflow:hidden;background:#151619}.ticker-track{display:flex;justify-content:space-around;gap:40px;padding:19px 0;white-space:nowrap;color:#a9aaad;font:600 .78rem 'Space Grotesk';letter-spacing:.15em;text-transform:uppercase}.ticker b{color:var(--accent)}
+    /* about */
+    .about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px;align-items:center}.about-image{height:490px;position:relative;border-radius:7px;overflow:hidden}.about-image img{width:100%;height:100%;object-fit:cover;filter:brightness(.78)}.image-caption{position:absolute;bottom:20px;left:20px;background:#111d;padding:12px 16px;border-left:2px solid var(--accent);font-size:.85rem}.about-copy p{color:var(--muted)}.about-stats{display:flex;gap:38px;margin-top:32px;padding-top:26px;border-top:1px solid var(--line)}.stat strong{display:block;font:700 1.7rem 'Space Grotesk';color:var(--accent2)}.stat span{font-size:.8rem;color:var(--muted)}
+    /* instruments */
+    .instruments{background:#151619}.instrument-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.instrument-card{background:var(--panel);border:1px solid var(--line);border-radius:7px;overflow:hidden;transition:.3s}.instrument-card:hover{transform:translateY(-7px);border-color:#ff5b3580}.instrument-card img{height:205px;width:100%;object-fit:cover;filter:brightness(.78);transition:.5s}.instrument-card:hover img{filter:brightness(.98);transform:scale(1.035)}.card-content{padding:23px}.card-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.number{font:600 .75rem 'Space Grotesk';color:var(--accent2)}.card-content p{color:var(--muted);font-size:.92rem;margin-bottom:18px}.text-link{font-weight:700;font-size:.88rem;color:var(--accent2)}.text-link span{transition:.2s;display:inline-block}.text-link:hover span{transform:translateX(5px)}
+    /* guitar focus */
+    .guitar-feature{display:grid;grid-template-columns:1fr 1fr;gap:65px;align-items:center}.guitar-visual{height:570px;border-radius:7px;overflow:hidden;position:relative}.guitar-visual img{height:100%;width:100%;object-fit:cover;filter:brightness(.78)}.guitar-visual:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,#1119)}.guitar-copy p{color:var(--muted)}.guitar-types{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:28px 0}.type{padding:15px;background:var(--panel);border:1px solid var(--line);border-radius:5px}.type strong{display:block;font:600 1rem 'Space Grotesk'}.type span{font-size:.8rem;color:var(--muted)}
+    /* reasons and process */
+    .reasons{background:#151619}.reason-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}.reason{padding:27px 23px;border-top:1px solid #ffffff25}.reason-icon{font-size:1.5rem;color:var(--accent2);margin-bottom:22px}.reason p{color:var(--muted);font-size:.92rem}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.step{padding:25px 20px;background:var(--panel);border:1px solid var(--line);border-radius:6px}.step-no{font:700 2rem 'Space Grotesk';color:var(--accent);margin-bottom:24px}.step p{font-size:.9rem;color:var(--muted);margin:0}
+    /* testimonials and FAQ */
+    .testimonials{background:#151619}.quote-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.quote{padding:28px;background:var(--panel);border:1px solid var(--line);border-radius:6px}.stars{color:var(--accent2);letter-spacing:3px;margin-bottom:18px}.quote blockquote{margin:0 0 24px;color:#ddd;font-size:.96rem}.person{display:flex;align-items:center;gap:12px}.person-dot{width:37px;height:37px;border-radius:50%;background:linear-gradient(135deg,#ff9a54,#683d37)}.person strong{display:block;font-size:.86rem}.person small{color:var(--muted)}.faq-grid{display:grid;grid-template-columns:.7fr 1.3fr;gap:75px}.faq-list details{border-bottom:1px solid var(--line);padding:20px 0}.faq-list summary{cursor:pointer;list-style:none;font:600 1.05rem 'Space Grotesk';display:flex;justify-content:space-between;gap:20px}.faq-list summary:after{content:"+";color:var(--accent);font-size:1.3rem}.faq-list details[open] summary:after{content:"−"}.faq-list details p{color:var(--muted);margin:13px 35px 0 0;font-size:.93rem}
+    /* contact */
+    .contact{background:linear-gradient(135deg,#241916,#151619 60%)}.contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:70px}.contact-info p{color:var(--muted)}.contact-line{display:flex;gap:14px;align-items:flex-start;margin:25px 0}.contact-symbol{color:var(--accent2);font-size:1.2rem;width:25px}.contact-line small{display:block;color:var(--muted)}.contact-form{background:#1b1d21;padding:30px;border:1px solid var(--line);border-radius:7px}.form-row{display:grid;grid-template-columns:1fr 1fr;gap:15px}.field{margin-bottom:16px}.field label{display:block;font-size:.82rem;margin-bottom:7px;color:#ddd}.field input,.field textarea{width:100%;background:#111316;border:1px solid #ffffff20;border-radius:4px;padding:13px;color:white;outline:none}.field input:focus,.field textarea:focus{border-color:var(--accent)}.field textarea{min-height:125px;resize:vertical}.form-note{font-size:.78rem;color:var(--muted);margin:12px 0 0}
+    .final-cta{padding:80px 0;text-align:center;background:linear-gradient(110deg,#e94d2d,#ff7545);color:white}.final-cta h2{max-width:720px;margin:12px auto 20px}.final-cta p{color:#ffe3d9}.final-cta .btn{background:#17181b;border-color:#17181b}.final-cta .btn:hover{background:#303238}
+    footer{padding:65px 0 25px;background:#0b0c0e}.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:40px;padding-bottom:45px}.footer-brand p{color:var(--muted);max-width:290px;font-size:.9rem;margin-top:18px}.footer-col h3{font-size:1rem;letter-spacing:0;margin-bottom:18px}.footer-col a,.footer-col p{display:block;color:var(--muted);font-size:.88rem;margin:9px 0}.footer-col a:hover{color:var(--accent2)}.socials{display:flex;gap:9px;margin-top:20px}.socials a{width:34px;height:34px;display:grid;place-items:center;border:1px solid var(--line);border-radius:50%;margin:0;color:white}.copyright{border-top:1px solid var(--line);padding-top:20px;display:flex;justify-content:space-between;gap:20px;color:#777;font-size:.78rem}
+    .float-wa,.back-top{position:fixed;z-index:90;right:22px;width:49px;height:49px;border-radius:50%;display:grid;place-items:center;color:white;box-shadow:0 8px 25px #0006}.float-wa{bottom:22px;background:#20b96b;font-size:1.35rem}.back-top{bottom:82px;background:#292c32;border:1px solid var(--line);font-size:1.2rem;opacity:0;pointer-events:none;transform:translateY(10px);transition:.25s}.back-top.show{opacity:1;pointer-events:auto;transform:none}
+    .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}
+    @media(max-width:950px){.nav-links{gap:15px}.nav-links a{font-size:.8rem}.hero-grid{grid-template-columns:1fr  .8fr}.hero-visual{min-height:420px}.about-grid,.guitar-feature{gap:40px}.footer-grid{grid-template-columns:1fr 1fr}.faq-grid{gap:35px}}
+    @media(max-width:760px){.container{width:min(var(--max),calc(100% - 34px))}.section{padding:78px 0}nav{height:70px}.menu-toggle{display:block}.nav-links{position:fixed;inset:70px 0 auto 0;background:#111316;display:flex;flex-direction:column;align-items:stretch;gap:0;padding:12px 25px 25px;border-bottom:1px solid var(--line);transform:translateY(-150%);opacity:0;pointer-events:none;transition:.3s}.nav-links.open{transform:none;opacity:1;pointer-events:auto}.nav-links a{padding:13px 0;font-size:1rem;border-bottom:1px solid #ffffff0c}.nav-links .btn{margin-top:15px;text-align:center}.hero{padding:70px 0 65px;min-height:0}.hero-grid{grid-template-columns:1fr}.hero-visual{min-height:390px;margin-top:20px}.hero-photo{inset:10px 18px}.hero-note{margin-top:25px}.about-grid,.guitar-feature,.contact-grid,.faq-grid{grid-template-columns:1fr}.about-image{height:360px}.instrument-grid{grid-template-columns:1fr 1fr}.instrument-card img{height:160px}.reason-grid{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}.quote-grid{grid-template-columns:1fr}.guitar-visual{height:390px;order:2}.footer-grid{grid-template-columns:1fr 1fr}.contact-grid{gap:35px}}
+    @media(max-width:480px){h1{font-size:3.15rem}.hero-visual{min-height:320px}.floating-tag{padding:10px 12px}.tag-one{top:35px}.tag-two{bottom:30px}.instrument-grid,.reason-grid,.steps,.guitar-types,.form-row,.footer-grid{grid-template-columns:1fr}.instrument-card img{height:190px}.about-stats{gap:20px}.stat strong{font-size:1.4rem}.contact-form{padding:20px}.copyright{flex-direction:column}.ticker-track{justify-content:flex-start;padding-left:20px}.section-head{margin-bottom:32px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+  </style>
+</head>
+<body>
+  <div class="nav-wrap">
+    <nav class="container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Heatstroke home"><span class="brand-mark">H</span>HEATSTROKE<span style="color:var(--accent)">.</span></a>
+      <button class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a><a href="#about">About</a><a href="#instruments">Instruments</a><a href="#why-us">Why us</a><a href="#stories">Stories</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
+        <a class="btn btn-small" href="#instruments">Explore now ↗</a>
+      </div>
+    </nav>
+  </div>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <span class="eyebrow">A world of sound, all in one place</span>
+          <h1>Find your sound.<br><span style="color:var(--accent)">Feel the music.</span></h1>
+          <p>From the first strum to the final encore, explore the instruments that bring music to life. Discover their stories, sounds and possibilities — with guitars in the spotlight.</p>
+          <div class="hero-actions"><a class="btn" href="#instruments">Explore instruments <span>↗</span></a><a class="btn btn-outline" href="#about">Discover Heatstroke</a></div>
+          <div class="hero-note"><div class="avatar-stack"><span></span><span></span><span></span></div><span>A curious space for music lovers, learners and players.</span></div>
+        </div>
+        <div class="hero-visual reveal">
+          <div class="hero-photo"><img src="https://images.unsplash.com/photo-1510915361894-db8b60106cb1?auto=format&fit=crop&w=1100&q=85" alt="Musician playing an electric guitar on stage"></div>
+          <div class="floating-tag tag-one"><span class="tag-icon">✳</span><strong>Make some noise.</strong><small>Explore. Learn. Play.</small></div>
+          <div class="floating-tag tag-two"><strong>6+ instrument families</strong><small>Endless ways to express yourself</small></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="ticker" aria-label="Explore music"><div class="ticker-track"><span>GUITARS <b>✳</b></span><span>STRINGS</span><span>KEYS <b>✳</b></span><span>DRUMS</span><span>BRASS <b>✳</b></span><span>WOODWINDS</span><span>MAKE MUSIC</span></div></div>
+
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="about-image reveal"><img src="https://images.unsplash.com/photo-1524368545928-5b5e00ddc76b?auto=format&fit=crop&w=900&q=85" alt="Musical instruments and musicians at a live performance"><div class="image-caption">Music is a language everyone can explore.</div></div>
+        <div class="about-copy reveal"><span class="eyebrow">About Heatstroke</span><h2>Curiosity is where every great sound begins.</h2>
+          <p>Heatstroke is an independent music-instrument knowledge hub created for people who want to understand what makes music sound and feel the way it does.</p>
+          <p>Founded by <strong>Arjun Sharma</strong>, Heatstroke brings instrument guides, beginner-friendly explanations and guitar-focused discoveries together in one welcoming place. Whether you're choosing your first instrument or expanding what you know, start exploring at your own pace.</p>
+          <div class="about-stats"><div class="stat"><strong>01</strong><span>Start with curiosity</span></div><div class="stat"><strong>∞</strong><span>Sounds to discover</span></div><div class="stat"><strong>6</strong><span>Instrument families</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section instruments" id="instruments">
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow">Explore the instrument universe</span><h2>Every instrument has a voice.</h2><p>Discover the families behind the music you love. Learn how they work, what makes them unique and where their sounds fit.</p></div>
+        <div class="instrument-grid">
+          <article class="instrument-card reveal"><img src="https://images.unsplash.com/photo-1510915361894-db8b60106cb1?auto=format&fit=crop&w=700&q=80" alt="Electric guitar being played"><div class="card-content"><div class="card-top"><h3>Guitars</h3><span class="number">01 / STRINGS</span></div><p>From warm acoustic strums to powerful electric riffs, explore the instrument at the heart of countless genres.</p><a class="text-link" href="#guitars">Explore guitar types <span>→</span></a></div></article>
+          <article class="instrument-card reveal"><img src="https://images.unsplash.com/photo-1520523839897-bd0b52f945a0?auto=format&fit=crop&w=700&q=80" alt="Grand piano keyboard"><div class="card-content"><div class="card-top"><h3>Keyboards</h3><span class="number">02 / KEYS</span></div><p>Explore piano, digital keyboards and synthesizers — from expressive melodies to electronic textures.</p><a class="text-link" href="#contact">Learn more <span>→</span></a></div></article>
+          <article class="instrument-card reveal"><img src="https://images.unsplash.com/photo-1519892300165-cb5542fb47c7?auto=format&fit=crop&w=700&q=80" alt="Drum kit in a music studio"><div class="card-content"><div class="card-top"><h3>Drums & Percussion</h3><span class="number">03 / RHYTHM</span></div><p>Discover the beats, grooves and rhythmic patterns that give a song its pulse.</p><a class="text-link" href="#contact">Learn more <span>→</span></a></div></article>
+          <article class="instrument-card reveal"><img src="https://images.unsplash.com/photo-1519683109079-d5f539e1542f?auto=format&fit=crop&w=700&q=80" alt="Brass musical instrument"><div class="card-content"><div class="card-top"><h3>Brass</h3><span class="number">04 / WIND</span></div><p>Meet trumpets, trombones and tubas, known for their bold, resonant sound.</p><a class="text-link" href="#contact">Learn more <span>→</span></a></div></article>
+          <article class="instrument-card reveal"><img src="https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?auto=format&fit=crop&w=700&q=80" alt="Woodwind instrument close up"><div class="card-content"><div class="card-top"><h3>Woodwinds</h3><span class="number">05 / WIND</span></div><p>Explore the expressive tones of flutes, clarinets, saxophones and more.</p><a class="text-link" href="#contact">Learn more <span>→</span></a></div></article>
+          <article class="instrument-card reveal"><img src="https://images.unsplash.com/photo-1461360228754-6e81c478b882?auto=format&fit=crop&w=700&q=80" alt="Violin resting in its case"><div class="card-content"><div class="card-top"><h3>Orchestral Strings</h3><span class="number">06 / STRINGS</span></div><p>From violin to cello, discover instruments that shape orchestral and cinematic sound.</p><a class="text-link" href="#contact">Learn more <span>→</span></a></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="guitars">
+      <div class="container guitar-feature">
+        <div class="guitar-visual reveal"><img src="https://images.unsplash.com/photo-1550291652-6ea9114a47b1?auto=format&fit=crop&w=1000&q=85" alt="Close-up of an electric guitar"></div>
+        <div class="guitar-copy reveal"><span class="eyebrow">Heatstroke guitar guide</span><h2>Six strings. A thousand directions.</h2><p>The guitar can be gentle, gritty, rhythmic or soaring. Its different designs shape its feel and sound, making it one of the most versatile instruments to explore.</p>
+          <div class="guitar-types">
+            <div class="type"><strong>Acoustic</strong><span>Natural, resonant sound</span></div><div class="type"><strong>Classical</strong><span>Nylon strings, warm tone</span></div>
+            <div class="type"><strong>Electric</strong><span>Amplified, highly versatile</span></div><div class="type"><strong>Bass</strong><span>Low-end groove and pulse</span></div>
+            <div class="type"><strong>Electro-acoustic</strong><span>Acoustic feel, amplified output</span></div><div class="type"><strong>12-string</strong><span>Rich, shimmering sound</span></div>
+          </div>
+          <a class="btn" href="#contact">Ask a guitar question ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reasons" id="why-us">
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow">Why Heatstroke</span><h2>Made for the music-curious.</h2><p>Good information should make the world of instruments easier to understand — not harder to enter.</p></div>
+        <div class="reason-grid">
+          <div class="reason reveal"><div class="reason-icon">✳</div><h3>Beginner-friendly</h3><p>Clear introductions help newcomers understand instruments without getting lost in jargon.</p></div>
+          <div class="reason reveal"><div class="reason-icon">⌁</div><h3>Guitar-first focus</h3><p>Explore guitar styles, their differences and the sounds they can create.</p></div>
+          <div class="reason reveal"><div class="reason-icon">◎</div><h3>Explore at your pace</h3><p>Move between instrument families and topics based on your own interests.</p></div>
+          <div class="reason reveal"><div class="reason-icon">◈</div><h3>Useful context</h3><p>Learn about instrument families, playing approaches and where instruments are used.</p></div>
+          <div class="reason reveal"><div class="reason-icon">⌘</div><h3>One welcoming hub</h3><p>Find a starting point whether you're a listener, a learner or an active musician.</p></div>
+          <div class="reason reveal"><div class="reason-icon">↗</div><h3>Built around curiosity</h3><p>Discover new sounds and keep asking questions as your musical knowledge grows.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="how-it-works">
+      <div class="container"><div class="section-head reveal"><span class="eyebrow">Your journey</span><h2>Four steps into the sound.</h2><p>No experience needed. Just follow what interests you.</p></div>
+        <div class="steps">
+          <div class="step reveal"><div class="step-no">01</div><h3>Choose a sound</h3><p>Start with an instrument or music style that catches your attention.</p></div>
+          <div class="step reveal"><div class="step-no">02</div><h3>Explore the basics</h3><p>Learn its parts, sound, playing method and common variations.</p></div>
+          <div class="step reveal"><div class="step-no">03</div><h3>Compare your options</h3><p>Understand how related instruments differ and what suits your interests.</p></div>
+          <div class="step reveal"><div class="step-no">04</div><h3>Keep discovering</h3><p>Reach out with questions and continue exploring the world of music.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section testimonials" id="stories">
+      <div class="container"><div class="section-head reveal"><span class="eyebrow">Community voices</span><h2>Every music journey starts somewhere.</h2><p>These are sample testimonial layouts. Replace them with genuine feedback when available.</p></div>
+        <div class="quote-grid">
+          <article class="quote reveal"><div class="stars">★★★★★</div><blockquote>“I finally understood the difference between acoustic and electric guitars. The simple explanations made it much easier to compare them.”</blockquote><div class="person"><span class="person-dot"></span><div><strong>Sample reader</strong><small>Beginner guitarist</small></div></div></article>
+          <article class="quote reveal"><div class="stars">★★★★★</div><blockquote>“A nice starting point for exploring instruments beyond the ones I already knew. The guitar section especially caught my interest.”</blockquote><div class="person"><span class="person-dot"></span><div><strong>Sample reader</strong><small>Music enthusiast</small></div></div></article>
+          <article class="quote reveal"><div class="stars">★★★★★</div><blockquote>“The layout makes it easy to browse different instrument families and learn a little about each one.”</blockquote><div class="person"><span class="person-dot"></span><div><strong>Sample reader</strong><small>Curious learner</small></div></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container faq-grid"><div class="section-head reveal"><span class="eyebrow">Good to know</span><h2>Questions, answered.</h2><p>Some quick answers to help you get started exploring instruments.</p></div>
+        <div class="faq-list reveal">
+          <details><summary>What is Heatstroke?</summary><p>Heatstroke is a music-instrument knowledge website focused on introducing different instrument families, with extra attention to guitars and guitar types.</p></details>
+          <details><summary>Do I need musical experience to use this site?</summary><p>No. The content is intended to be approachable for beginners as well as people who already play or enjoy music.</p></details>
+          <details><summary>What are the main types of guitar?</summary><p>Common types include acoustic, classical, electric, bass, electro-acoustic and 12-string guitars. Each has a different construction, playing feel and sound.</p></details>
+          <details><summary>What is the difference between an acoustic and electric guitar?</summary><p>An acoustic guitar produces sound through its resonating body. An electric guitar uses pickups and typically an amplifier to produce and shape its sound.</p></details>
+          <details><summary>Which instrument should a beginner choose?</summary><p>Choose based on the music you enjoy, the sound you want to make, your comfort and the time you can spend practising. Trying an instrument before buying can help.</p></details>
+          <details><summary>Does Heatstroke sell instruments or offer lessons?</summary><p>This website is currently presented as an educational information hub. Add verified store, lesson or service details here if those offerings become available.</p></details>
+          <details><summary>Can I ask a question about a guitar?</summary><p>Yes. Use the contact details or enquiry form on this page to send a question.</p></details>
+          <details><summary>Can I suggest an instrument topic?</summary><p>Absolutely. Send a message with the instrument or topic you'd like to see covered.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info reveal"><span class="eyebrow">Get in touch</span><h2>Let's talk music.</h2><p>Have a question, a topic suggestion or want to know more about an instrument? Send Heatstroke a message.</p>
+          <div class="contact-line"><span class="contact-symbol">☎</span><div><small>Phone / WhatsApp</small><a href="tel:+919897444326">+91 98974 44326</a></div></div>
+          <div class="contact-line"><span class="contact-symbol">✉</span><div><small>Email</small><a href="mailto:sharma.arjun1070@gmail.com">sharma.arjun1070@gmail.com</a></div></div>
+          <div class="contact-line"><span class="contact-symbol">⌖</span><div><small>Based in</small><span>Meerut, Uttar Pradesh, India</span></div></div>
+        </div>
+        <form class="contact-form reveal" id="contactForm">
+          <div class="form-row"><div class="field"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" placeholder="Name" required></div><div class="field"><label for="phone">Phone number</label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="Phone (optional)"></div></div>
+          <div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required></div>
+          <div class="field"><label for="message">Your message</label><textarea id="message" name="message" placeholder="Tell us what you'd like to know..." required></textarea></div>
+          <button class="btn" type="submit">Send enquiry ↗</button>
+          <p class="form-note">This form opens your email app with your message ready to send. It does not store submissions on this website.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="final-cta"><div class="container reveal"><span class="eyebrow" style="color:#ffe1d6">Your next discovery starts here</span><h2>There’s a whole world of sound waiting for you.</h2><p>Pick an instrument. Follow your curiosity. Find your sound.</p><a class="btn" href="#instruments">Explore instruments ↗</a></div></section>
+  </main>
+
+  <footer>
+    <div class="container"><div class="footer-grid">
+      <div class="footer-brand"><a class="brand" href="#home"><span class="brand-mark">H</span>HEATSTROKE<span style="color:var(--accent)">.</span></a><p>A welcoming guide to musical instruments, sounds and discovery — with guitars taking centre stage.</p><div class="socials"><a href="https://www.instagram.com/" aria-label="Instagram">ig</a><a href="https://www.youtube.com/" aria-label="YouTube">▶</a><a href="https://www.facebook.com/" aria-label="Facebook">f</a></div></div>
+      <div class="footer-col"><h3>Explore</h3><a href="#home">Home</a><a href="#about">About Heatstroke</a><a href="#instruments">Instruments</a><a href="#guitars">Guitar guide</a><a href="#why-us">Why choose us</a></div>
+      <div class="footer-col"><h3>Instrument guides</h3><a href="#guitars">Guitar types</a><a href="#instruments">Keyboards</a><a href="#instruments">Drums & percussion</a><a href="#instruments">Brass & woodwinds</a><a href="#instruments">Orchestral strings</a></div>
+      <div class="footer-col"><h3>Contact</h3><a href="tel:+919897444326">+91 98974 44326</a><a href="mailto:sharma.arjun1070@gmail.com">sharma.arjun1070@gmail.com</a><p>Meerut, Uttar Pradesh, India</p><a href="#contact">Send an enquiry ↗</a></div>
+    </div><div class="copyright"><span>© <span id="year"></span> Heatstroke. All rights reserved.</span><span>Made for the love of music.</span></div></div>
+  </footer>
+
+  <a class="float-wa" href="https://wa.me/919897444326" target="_blank" rel="noopener" aria-label="Chat with Heatstroke on WhatsApp">✆</a>
+  <button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+
+  <script>
+    const menuButton = document.querySelector('.menu-toggle');
+    const navLinks = document.getElementById('navLinks');
+    menuButton.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('open');
+      menuButton.setAttribute('aria-expanded', String(isOpen));
+      menuButton.setAttribute('aria-label', isOpen ? 'Close navigation menu' : 'Open navigation menu');
+      menuButton.textContent = isOpen ? '×' : '☰';
+      document.body.classList.toggle('menu-open', isOpen);
+    });
+    navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      navLinks.classList.remove('open'); document.body.classList.remove('menu-open');
+      menuButton.setAttribute('aria-expanded','false'); menuButton.textContent='☰';
+    }));
+
+    const backTop = document.getElementById('backTop');
+    window.addEventListener('scroll', () => backTop.classList.toggle('show', window.scrollY > 500), {passive:true});
+    backTop.addEventListener('click', () => window.scrollTo({top:0,behavior:'smooth'}));
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); }
+      });
+    }, {threshold:0.12});
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    document.getElementById('contactForm').addEventListener('submit', event => {
+      event.preventDefault();
+      const form = event.currentTarget;
+      const data = new FormData(form);
+      const subject = encodeURIComponent('Heatstroke website enquiry');
+      const body = encodeURIComponent(
+        `Name: ${data.get('name')}\nPhone: ${data.get('phone') || 'Not provided'}\nEmail: ${data.get('email')}\n\nMessage:\n${data.get('message')}`
+      );
+      window.location.href = `mailto:sharma.arjun1070@gmail.com?subject=${subject}&body=${body}`;
+    });
+  </script>
+</body>
+</html>
